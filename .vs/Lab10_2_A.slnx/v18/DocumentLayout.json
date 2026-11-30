@@ -1,0 +1,92 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\OneDrive\\Desktop\\Lab10_2_A\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{ADB85069-0873-40A7-C969-51E417F02892}|UnitTest10_2_A\\UnitTest10_2_A.vcxproj|C:\\Users\\User\\OneDrive\\Desktop\\Lab10_2_A\\UnitTest10_2_A\\UnitTest10_2_A.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{ADB85069-0873-40A7-C969-51E417F02892}|UnitTest10_2_A\\UnitTest10_2_A.vcxproj|solutionrelative:UnitTest10_2_A\\UnitTest10_2_A.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E163A45-40B9-4486-A2EB-DF6808170380}|Lab10_2_A\\Lab10_2_A.vcxproj|C:\\Users\\User\\OneDrive\\Desktop\\Lab10_2_A\\Lab10_2_A\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8E163A45-40B9-4486-A2EB-DF6808170380}|Lab10_2_A\\Lab10_2_A.vcxproj|solutionrelative:Lab10_2_A\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E163A45-40B9-4486-A2EB-DF6808170380}|Lab10_2_A\\Lab10_2_A.vcxproj|C:\\Users\\User\\OneDrive\\Desktop\\Lab10_2_A\\Lab10_2_A\\student10_2_a.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8E163A45-40B9-4486-A2EB-DF6808170380}|Lab10_2_A\\Lab10_2_A.vcxproj|solutionrelative:Lab10_2_A\\student10_2_a.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E163A45-40B9-4486-A2EB-DF6808170380}|Lab10_2_A\\Lab10_2_A.vcxproj|C:\\Users\\User\\OneDrive\\Desktop\\Lab10_2_A\\Lab10_2_A\\student10_2_a.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8E163A45-40B9-4486-A2EB-DF6808170380}|Lab10_2_A\\Lab10_2_A.vcxproj|solutionrelative:Lab10_2_A\\student10_2_a.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UnitTest10_2_A.cpp",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Lab10_2_A\\UnitTest10_2_A\\UnitTest10_2_A.cpp",
+              "RelativeDocumentMoniker": "UnitTest10_2_A\\UnitTest10_2_A.cpp",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\Lab10_2_A\\UnitTest10_2_A\\UnitTest10_2_A.cpp",
+              "RelativeToolTip": "UnitTest10_2_A\\UnitTest10_2_A.cpp",
+              "ViewState": "AgIAABsAAAAAAAAAAAAowDkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-11-30T18:30:02.493Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "main.cpp",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Lab10_2_A\\Lab10_2_A\\main.cpp",
+              "RelativeDocumentMoniker": "Lab10_2_A\\main.cpp",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\Lab10_2_A\\Lab10_2_A\\main.cpp",
+              "RelativeToolTip": "Lab10_2_A\\main.cpp",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAowGQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-11-30T18:29:28.09Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "student10_2_a.cpp",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Lab10_2_A\\Lab10_2_A\\student10_2_a.cpp",
+              "RelativeDocumentMoniker": "Lab10_2_A\\student10_2_a.cpp",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\Lab10_2_A\\Lab10_2_A\\student10_2_a.cpp",
+              "RelativeToolTip": "Lab10_2_A\\student10_2_a.cpp",
+              "ViewState": "AgIAALMAAAAAAAAAAAAowNQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-11-30T18:28:58.308Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "student10_2_a.h",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Lab10_2_A\\Lab10_2_A\\student10_2_a.h",
+              "RelativeDocumentMoniker": "Lab10_2_A\\student10_2_a.h",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\Lab10_2_A\\Lab10_2_A\\student10_2_a.h",
+              "RelativeToolTip": "Lab10_2_A\\student10_2_a.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-11-30T18:28:15.023Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
